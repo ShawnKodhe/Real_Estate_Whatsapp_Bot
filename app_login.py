@@ -10,8 +10,8 @@ app.secret_key = "supersecretkey"  # change this later
 # -------------------------
 def get_db():
     return psycopg2.connect(
-        host="YOUR_RDS_ENDPOINT",
-        database="whatsappbot",
+        host="whatsappbot.c7eg860comqm.eu-north-1.rds.amazonaws.com",
+        database="postgres",
         user="admin",
         password="YOUR_PASSWORD"
     )
